@@ -6,6 +6,7 @@ Homebrew formulae published by astx-jp.
 
 ```sh
 brew tap astx-jp/tap
+brew trust astx-jp/tap
 brew install agent-screen-hub
 sc setup
 ```
